@@ -3,6 +3,8 @@
 A mobile-first Flutter chess game with a medieval armory theme, local two-player
 and computer-opponent modes, playful copyable match messages, and PGN export.
 
+Play the web demo: [Alexander Catropa: Chessblade](https://devcatropa.github.io/alexander-catropa-chessblade/).
+
 ## Run
 
 ```powershell
