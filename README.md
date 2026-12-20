@@ -5,6 +5,8 @@ and computer-opponent modes, playful copyable match messages, and PGN export.
 
 Play the web demo: [Alexander Catropa: Chessblade](https://devcatropa.github.io/alexander-catropa-chessblade/).
 
+![Chessblade on desktop](print-desktop.png)
+
 ## Run
 
 ```powershell
